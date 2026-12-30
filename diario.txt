@@ -42,3 +42,7 @@ abril 07 de 2026. La misión Artemis II está cumpliendo las expectativas y dent
 o cuatro días harán el regreso a la Tierra, otra maniobra crítica que se esperado
 salga bien. Netflix dio comunicado que no se como tonmarlo sobre SBR. Y por último 
 probablemente se produzca un evento geopolítico demasiado trágico para la historia. 
+
+diciembre 29 de 2026. Volviendo al ruedo en este proyecto. Ya controlo más o menos algunas
+cosas que no sabía hacer la última vez que lo modifiqué este trabajo como por ejemplo crear
+ramas para mantener segura la principal. 
